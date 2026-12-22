@@ -128,8 +128,8 @@ function Home() {
           </div>
         </div>
         <div className="hero-media">
-          <img src="img/06.jpg" alt="هودي براح" />
-          <img src="img/18.jpg" alt="جاكيت براح" />
+          <img src="img/hoodie-brown.jpg" alt="هودي براح" />
+          <img src="img/rack.jpg" alt="جاكيت براح" />
         </div>
       </section>
 
